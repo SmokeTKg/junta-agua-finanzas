@@ -1,0 +1,48 @@
+# --- Dependencias y compilación ---
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# --- Secretos y configuración local (NUNCA subir) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+.dev.vars*
+!.dev.vars.example
+secrets/
+credentials*.json
+service-account*.json
+supabase/.temp/
+supabase/.branches/
+
+# --- Herramientas de hosting y despliegue ---
+.wrangler/
+.netlify/
+.vercel/
+.firebase/
+.cloudflare/
+
+# --- Editores, sistema y registros ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
+*.local
+
+# --- Archivos temporales de pruebas ---
+prueba*.html
+src/prueba*.tsx
+*.tmp

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ícono "de borde a borde" para Android (maskable) e iPhone (apple-touch-icon).
+       Cada sistema le aplica su propia forma redondeada: por eso no lleva esquinas ni márgenes.
+       El azul es el mismo de la pantalla de carga (background_color), así en Android
+       la pantalla de carga se ve como un fondo azul continuo con la gota blanca.
+       La gota queda dentro de la zona segura (círculo central del 80%). -->
+  <rect width="512" height="512" fill="#1e4f8a"/>
+  <g transform="translate(256 262) scale(0.6) translate(-256 -274)">
+    <path d="M256 92c-62 86-128 160-128 236a128 128 0 0 0 256 0c0-76-66-150-128-236z" fill="#ffffff"/>
+    <path d="M196 332a60 60 0 0 0 60 60" stroke="#1e4f8a" stroke-width="22" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

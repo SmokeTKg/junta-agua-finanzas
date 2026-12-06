@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Control financiero para juntas de agua comunitarias: ingresos, egresos y estado de resultados" />
+    <meta name="theme-color" content="#f9fafb" />
+
+    <!-- Comportamiento de app instalada (pantalla completa, nombre y barra superior) -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Junta de Agua" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
+
+    <!-- Pantallas de carga de iPhone (generadas con: npm run iconos) -->
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1320x2868.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2868x1320.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1206x2622.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2622x1206.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1260x2736.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2736x1260.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1290x2796.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2796x1290.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1179x2556.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2556x1179.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1170x2532.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2532x1170.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1284x2778.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2778x1284.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1125x2436.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2436x1125.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1242x2688.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2688x1242.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/apple-splash-portrait-828x1792.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" href="/apple-splash-landscape-1792x828.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/apple-splash-portrait-1242x2208.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" href="/apple-splash-landscape-2208x1242.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/apple-splash-portrait-750x1334.png">
+    <link rel="apple-touch-startup-image" media="screen and (device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" href="/apple-splash-landscape-1334x750.png">
+
+    <title>Junta de Agua · Comunidad Demo</title>
+
+    <!-- Animación de apertura: continúa la pantalla de carga del teléfono (mismo azul y misma gota).
+         Va escrita aquí (sin esperar a React) para que aparezca al instante. -->
+    <style>
+      /* Primer cuadro = pantalla de carga del teléfono: azul liso y la gota blanca centrada.
+         Luego: la gota late, salen dos anillos de agua, sube un poco y aparece el nombre. */
+      #splash {
+        position: fixed; inset: 0; z-index: 9999;
+        display: flex; align-items: center; justify-content: center;
+        background: #1e4f8a;
+        color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+        -webkit-user-select: none; user-select: none;
+      }
+      #splash.sp-salida { opacity: 0; visibility: hidden; transform: scale(1.03); }
+      .sp-marca { position: relative; animation: sp-subir 0.6s 0.5s cubic-bezier(0.22, 0.9, 0.24, 1) both; }
+      .sp-icono { position: relative; width: 96px; height: 96px; display: grid; place-items: center; }
+      .sp-gota {
+        width: 66px; height: 94px; display: block;
+        animation: sp-latido 0.7s 0.12s cubic-bezier(0.4, 0, 0.2, 1) both;
+      }
+      .sp-anillo {
+        position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px;
+        border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.55); opacity: 0;
+        animation: sp-anillo 1.2s 0.2s cubic-bezier(0.1, 0.6, 0.3, 1) both;
+      }
+      .sp-anillo.sp-2 { animation-delay: 0.45s; }
+      .sp-textos {
+        position: absolute; top: 100%; left: 50%; width: 280px; margin: 22px 0 0 -140px;
+        text-align: center;
+      }
+      .sp-titulo { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; animation: sp-aparecer 0.5s 0.68s ease-out both; }
+      .sp-sub {
+        margin-top: 4px; font-size: 15px; font-weight: 400;
+        color: rgba(255, 255, 255, 0.7); animation: sp-aparecer 0.5s 0.8s ease-out both;
+      }
+      @keyframes sp-latido {
+        0% { transform: scale(1); }
+        40% { transform: scale(1.08); }
+        100% { transform: scale(1); }
+      }
+      @keyframes sp-anillo {
+        from { transform: scale(0.55); opacity: 0.85; }
+        to { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes sp-subir {
+        from { transform: translateY(0); }
+        to { transform: translateY(-34px); }
+      }
+      @keyframes sp-aparecer {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #splash *, #splash { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="splash" aria-hidden="true">
+      <div class="sp-marca">
+        <div class="sp-icono">
+          <span class="sp-anillo"></span>
+          <span class="sp-anillo sp-2"></span>
+          <svg class="sp-gota" viewBox="128 92 256 364" xmlns="http://www.w3.org/2000/svg">
+            <path d="M256 92c-62 86-128 160-128 236a128 128 0 0 0 256 0c0-76-66-150-128-236z" fill="#ffffff" />
+            <path d="M196 332a60 60 0 0 0 60 60" stroke="#1e4f8a" stroke-width="22" stroke-linecap="round" fill="none" />
+          </svg>
+        </div>
+        <div class="sp-textos">
+          <div class="sp-titulo">Junta de Agua</div>
+          <div class="sp-sub">Comunidad Demo</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      // Se muestra una vez por apertura de la app (no al recargar ni al navegar dentro de ella).
+      ;(function () {
+        var splash = document.getElementById('splash')
+        var meta = document.querySelector('meta[name="theme-color"]')
+        var visto = false
+        try {
+          visto = sessionStorage.getItem('splash-visto') === '1'
+          sessionStorage.setItem('splash-visto', '1')
+        } catch (e) {}
+        if (visto) {
+          splash.remove()
+          window.__appLista = function () {}
+          return
+        }
+        if (meta) meta.setAttribute('content', '#1e4f8a')
+        var inicio = Date.now()
+        var reducido = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches
+        var minimo = reducido ? 300 : 1400
+        function cerrar() {
+          if (!splash.isConnected || splash.classList.contains('sp-salida')) return
+          splash.classList.add('sp-salida')
+          if (meta) meta.setAttribute('content', document.documentElement.classList.contains('dark') ? '#0f141c' : '#f9fafb')
+          setTimeout(function () { splash.remove() }, 450)
+        }
+        // La app avisa cuando terminó de cargar; la animación dura al menos `minimo`
+        window.__appLista = function () {
+          setTimeout(cerrar, Math.max(0, minimo - (Date.now() - inicio)))
+        }
+        setTimeout(cerrar, 6000) // por seguridad, nunca se queda pegada
+      })()
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
