@@ -2,6 +2,8 @@
 
 **[Español](#español) · [English](#english)**
 
+**Demo en vivo · Live demo: [junta-agua-finanzas.pages.dev](https://junta-agua-finanzas.pages.dev)**
+
 ![Resumen en móvil](docs/capturas/resumen-movil.jpg)
 
 ---
@@ -14,7 +16,7 @@ Aplicación web progresiva (PWA) para que una **junta de agua comunitaria** llev
 
 ## Demo
 
-- **Demo en vivo:** _pendiente de publicar_ (ver [Publicar la demo](#publicar-la-demo)).
+- **Demo en vivo:** **[junta-agua-finanzas.pages.dev](https://junta-agua-finanzas.pages.dev)**: sin registro, con un toque se entra como administrador o como solo consulta.
 - **En su computadora, sin crear cuentas:**
 
 ```bash
@@ -148,7 +150,7 @@ npm run build:demo      # compilación de la demo en dist/
 
 ### Publicar la demo
 
-`npm run build:demo` deja un sitio estático en `dist/`, que se puede subir a cualquier hosting estático con reescritura a `index.html` (Cloudflare Pages, Netlify, Vercel). `public/_headers` ya trae las cabeceras del manifiesto y del service worker. Este repositorio **no publica nada por sí solo**: el flujo de CI solo compila.
+`npm run build:demo` deja un sitio estático en `dist/`, que se puede subir a cualquier hosting estático con reescritura a `index.html` (Cloudflare Pages, Netlify, Vercel). `public/_headers` ya trae las cabeceras del manifiesto y del service worker. La demo en vivo está desplegada así, en Cloudflare Pages. Este repositorio **no publica nada por sí solo**: el flujo de CI solo compila.
 
 ## Seguridad y privacidad
 
@@ -185,7 +187,7 @@ A **Progressive Web App (PWA)** that lets a **community water board** keep its i
 
 ## Demo
 
-- **Live demo:** _not published yet_ (see [Publishing the demo](#publishing-the-demo)).
+- **Live demo:** **[junta-agua-finanzas.pages.dev](https://junta-agua-finanzas.pages.dev)**: no sign-up, one click to enter as admin or read-only.
 - **On your machine, no accounts needed:**
 
 ```bash
@@ -311,7 +313,7 @@ npm run build:demo      # demo build into dist/
 
 ### Publishing the demo
 
-`npm run build:demo` outputs a static site in `dist/`, deployable to any static host with a rewrite to `index.html` (Cloudflare Pages, Netlify, Vercel). `public/_headers` already sets the manifest and service-worker headers. This repository **does not publish anything by itself**: the CI workflow only builds.
+`npm run build:demo` outputs a static site in `dist/`, deployable to any static host with a rewrite to `index.html` (Cloudflare Pages, Netlify, Vercel). `public/_headers` already sets the manifest and service-worker headers. The live demo is deployed exactly this way, on Cloudflare Pages. This repository **does not publish anything by itself**: the CI workflow only builds.
 
 ## Security & privacy
 
